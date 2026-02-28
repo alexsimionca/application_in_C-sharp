@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\utilizatoridataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|solutionrelative:utilizatoridataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|d:\\school\\liceu\\atestat\\atestat simionca alexandru\\tutorialc\u002B\u002B\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\tutorialmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|solutionrelative:tutorialmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\tutorialmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|solutionrelative:tutorialmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\suma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|solutionrelative:suma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F0D0BC6-B2D5-4BDA-B570-6AA85152FDF3}|TutorialC\u002B\u002B.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Suma.cs [Design]",
+              "DocumentMoniker": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\Suma.cs",
+              "RelativeDocumentMoniker": "Suma.cs",
+              "ToolTip": "C:\\AAelev\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\Suma.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-28T17:31:21.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "tutorialMain.cs",
+              "DocumentMoniker": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\tutorialMain.cs",
+              "RelativeDocumentMoniker": "tutorialMain.cs",
+              "ToolTip": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\tutorialMain.cs",
+              "RelativeToolTip": "tutorialMain.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAA0wCEAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-28T17:31:21.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "tutorialMain.cs [Design]",
+              "DocumentMoniker": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\tutorialMain.cs",
+              "RelativeDocumentMoniker": "tutorialMain.cs",
+              "ToolTip": "C:\\AAelev\\atestat\\ProiectAtestat\\TutorialC\u002B\u002B\\tutorialMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-28T17:31:21.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAAAKQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T17:31:21.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\AAelev\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-28T17:31:21.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UtilizatoriDataSet.xsd",
+              "DocumentMoniker": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\UtilizatoriDataSet.xsd",
+              "RelativeDocumentMoniker": "UtilizatoriDataSet.xsd",
+              "ToolTip": "D:\\School\\Liceu\\atestat\\Atestat Simionca Alexandru\\TutorialC\u002B\u002B\\UtilizatoriDataSet.xsd",
+              "RelativeToolTip": "UtilizatoriDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-02-28T17:31:21.546Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

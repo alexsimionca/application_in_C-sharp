@@ -1,0 +1,105 @@
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC++.csprojAssemblyReference.cache
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC__.Form1.resources
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC__.Properties.Resources.resources
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC++.csproj.GenerateResource.cache
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC++.csproj.CoreCompileInputs.cache
+D:\simi\atestat\TutorialC++\bin\Debug\Utilizatori.mdf
+D:\simi\atestat\TutorialC++\bin\Debug\Utilizatori_log.ldf
+D:\simi\atestat\TutorialC++\bin\Debug\TutorialC++.exe.config
+D:\simi\atestat\TutorialC++\bin\Debug\TutorialC++.exe
+D:\simi\atestat\TutorialC++\bin\Debug\TutorialC++.pdb
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC++.exe
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC++.pdb
+D:\simi\atestat\TutorialC++\obj\Debug\TutorialC__.Form2.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC++.csproj.AssemblyReference.cache
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC++.csproj.SuggestedBindingRedirects.cache
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.Form1.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.Form2.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.Properties.Resources.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC++.csproj.GenerateResource.cache
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC++.csproj.CoreCompileInputs.cache
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC++.exe
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC++.pdb
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\bin\Debug\Utilizatori.mdf
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\bin\Debug\Utilizatori_log.ldf
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\bin\Debug\TutorialC++.exe.config
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\bin\Debug\TutorialC++.exe
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\bin\Debug\TutorialC++.pdb
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.Suma.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.tutorialMain.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.verificare.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.maxim.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.divizori.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.prim.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.cmmdc.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.chestionar.resources
+C:\AAelev\atestat\ProiectAtestat\TutorialC++\obj\Debug\TutorialC__.Stergere.resources
+E:\Atestat Simionca Alexandru\TutorialC++\bin\Debug\Utilizatori.mdf
+E:\Atestat Simionca Alexandru\TutorialC++\bin\Debug\Utilizatori_log.ldf
+E:\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.exe.config
+E:\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.exe
+E:\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.pdb
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.AssemblyReference.cache
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.SuggestedBindingRedirects.cache
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.chestionar.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.cmmdc.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.divizori.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Form1.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Form2.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.maxim.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.prim.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Properties.Resources.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Stergere.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Suma.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.tutorialMain.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.verificare.resources
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.GenerateResource.cache
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.CoreCompileInputs.cache
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.exe
+E:\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.pdb
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\Utilizatori.mdf
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\Utilizatori_log.ldf
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.exe.config
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.exe
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.pdb
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.AssemblyReference.cache
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.SuggestedBindingRedirects.cache
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.chestionar.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.cmmdc.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.divizori.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Form1.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Form2.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.maxim.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.prim.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Properties.Resources.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Stergere.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Suma.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.tutorialMain.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.verificare.resources
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.GenerateResource.cache
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.CoreCompileInputs.cache
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.exe
+C:\AAelev\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.pdb
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\Utilizatori.mdf
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\Utilizatori_log.ldf
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.exe.config
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.exe
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\bin\Debug\TutorialC++.pdb
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.AssemblyReference.cache
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.exe.config
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.chestionar.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.cmmdc.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.divizori.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Form1.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Form2.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.maxim.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.prim.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Properties.Resources.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Stergere.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.Suma.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.tutorialMain.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC__.verificare.resources
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.GenerateResource.cache
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.csproj.CoreCompileInputs.cache
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.exe
+D:\School\Liceu\atestat\Atestat Simionca Alexandru\TutorialC++\obj\Debug\TutorialC++.pdb
